@@ -24,3 +24,5 @@
 - **Coordinate base:** a 0 coordinate proves 0-based indexing and a
   coordinate equal to N proves 1-based; in the ambiguous middle range
   0-based is tried first with a 1-based fallback if unsatisfiable.
+
+Validated locally before submission.
